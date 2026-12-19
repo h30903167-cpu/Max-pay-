@@ -1,0 +1,6 @@
+{
+  "name": "MaxPay",
+  "description": "MaxPay Pro — Agent Payment Gateway, IToken Buy/Sell, UPI Channels, Team Commission & Agent Hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
